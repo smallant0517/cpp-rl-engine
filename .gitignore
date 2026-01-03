@@ -1,0 +1,16 @@
+# Build directories
+bin/
+obj/
+
+# Executables
+*.exe
+
+# Object files
+*.o
+
+# Code::Blocks user files
+*.layout
+
+# OS junk
+.DS_Store
+Thumbs.db

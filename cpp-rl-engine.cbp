@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="cpp-rl-engine" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc-mingw64" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/cpp-rl-engine" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc-mingw64" />
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/cpp-rl-engine" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc-mingw64" />
+			</Target>
+		</Build>
+		<Unit filename="env.hpp" />
+		<Unit filename="gridworld.cpp" />
+		<Unit filename="gridworld.hpp" />
+		<Unit filename="main.cpp" />
+		<Unit filename="qlearning.cpp" />
+		<Unit filename="qlearning.hpp" />
+		<Unit filename="rng.hpp" />
+		<Unit filename="test_basic.cpp" />
+		<Unit filename="trainer.cpp" />
+		<Unit filename="trainer.hpp" />
+		<Unit filename="types.hpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
